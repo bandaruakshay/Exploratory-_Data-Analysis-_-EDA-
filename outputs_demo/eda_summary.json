@@ -1,0 +1,146 @@
+{
+  "summary": {
+    "shape": [
+      150,
+      5
+    ],
+    "dtypes": {
+      "feat1": "float64",
+      "feat2": "float64",
+      "feat3": "float64",
+      "feat4": "int64",
+      "target": "int64"
+    },
+    "missing_values": {
+      "feat1": 0,
+      "feat2": 0,
+      "feat3": 0,
+      "feat4": 0,
+      "target": 0
+    },
+    "describe": {
+      "feat1": {
+        "count": 150.0,
+        "mean": 5.125383623739267,
+        "std": 1.0236782491553904,
+        "min": 2.4470101841659213,
+        "25%": 4.336693144573317,
+        "50%": 5.136513240959144,
+        "75%": 5.848941248093729,
+        "max": 7.383144774863942
+      },
+      "feat2": {
+        "count": 150.0,
+        "mean": 2.8593510534850104,
+        "std": 1.948385355326256,
+        "min": -2.5451855128533003,
+        "25%": 1.6339361901936456,
+        "50%": 2.8033970859316097,
+        "75%": 4.219990985898534,
+        "max": 7.607833395367884
+      },
+      "feat3": {
+        "count": 150.0,
+        "mean": 4.759859208599608,
+        "std": 2.959578858870191,
+        "min": 0.0788410350844037,
+        "25%": 2.4866510907634107,
+        "50%": 4.161716220647879,
+        "75%": 7.093962982989048,
+        "max": 9.944007896476794
+      },
+      "feat4": {
+        "count": 150.0,
+        "mean": 49.04666666666667,
+        "std": 30.387063802421558,
+        "min": 0.0,
+        "25%": 22.0,
+        "50%": 48.0,
+        "75%": 79.0,
+        "max": 99.0
+      },
+      "target": {
+        "count": 150.0,
+        "mean": 1.04,
+        "std": 0.784754054576653,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 1.0,
+        "75%": 2.0,
+        "max": 2.0
+      }
+    }
+  },
+  "missing_path": null,
+  "correlation_heatmap": "outputs_demo\\correlation_heatmap.png",
+  "top_correlations": [
+    {
+      "var1": "feat1",
+      "var2": "feat3",
+      "corr": 0.18894473868421893
+    },
+    {
+      "var1": "feat2",
+      "var2": "target",
+      "corr": 0.14941377196294048
+    },
+    {
+      "var1": "feat1",
+      "var2": "target",
+      "corr": 0.14186036428123563
+    },
+    {
+      "var1": "feat1",
+      "var2": "feat4",
+      "corr": 0.07673968318233698
+    },
+    {
+      "var1": "feat3",
+      "var2": "target",
+      "corr": 0.07013025628758143
+    },
+    {
+      "var1": "feat4",
+      "var2": "target",
+      "corr": 0.053114042102663475
+    },
+    {
+      "var1": "feat2",
+      "var2": "feat3",
+      "corr": 0.05082776841742945
+    },
+    {
+      "var1": "feat3",
+      "var2": "feat4",
+      "corr": 0.04691076740669203
+    },
+    {
+      "var1": "feat2",
+      "var2": "feat4",
+      "corr": 0.041126644556101113
+    },
+    {
+      "var1": "feat1",
+      "var2": "feat2",
+      "corr": 0.033965627187928504
+    }
+  ],
+  "distribution_plots": [
+    "outputs_demo\\dist_0_feat1.png",
+    "outputs_demo\\dist_1_feat2.png",
+    "outputs_demo\\dist_2_feat3.png",
+    "outputs_demo\\dist_3_feat4.png",
+    "outputs_demo\\dist_4_target.png"
+  ],
+  "pairplot": "outputs_demo\\pairplot.png",
+  "feature_importance": [
+    "outputs_demo\\feature_importances.png",
+    0.36666666666666664,
+    {
+      "feat2": 0.27527386383399244,
+      "feat3": 0.257583837422521,
+      "feat1": 0.2541229347901381,
+      "feat4": 0.21301936395334845
+    }
+  ]
+}
